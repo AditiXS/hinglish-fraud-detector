@@ -1,0 +1,249 @@
+text,label,category,campaign,source
+Dear customer aapka SBI account aaj raat band ho jayega. Turant KYC update karein: http://sbi-kyc-upd.xyz,1,kyc,C001,seed_v1
+dear customer apka sbi account aaj raat band ho jayega. turnt kyc update kare: http://sbi-kyc-upd.xyz,1,kyc,C001,seed_v1
+dear customer apka sbi account aaj raat band ho jayega. turant kyc update karen: http://sbi-kyc-upd.xyz,1,kyc,C001,seed_v1
+Aapka bank khata block kar diya gaya hai. KYC update ke liye is link par click karein bit.ly/kycnow24,1,kyc,C002,seed_v1
+Aapka bank khaata block kar diya gaya h. KYC update ke liye is link par click kare bit.ly/kycnow24,1,kyc,C002,seed_v1
+apka bank khata block kar diya gaya h. KYC update ke liye is link par click krein bit.ly/kycnow24,1,kyc,C002,seed_v1
+"HDFC: Aapka PAN card link nahi hai, account 24 ghante me band hoga. Abhi update karein www.hdfc-pan-link.in",1,kyc,C003,seed_v1
+"HDFC: Aapka PAN card link nhi he, account 24 ghante me band hoga. Abhi update karen www.hdfc-pan-link.in",1,kyc,C003,seed_v1
+"HDFC: aapkaa PAN card link nahi he, account 24 ghante me band hoga. Abhi update kare www.hdfc-pan-link.in",1,kyc,C003,seed_v1
+"Priya grahak, aapki KYC expire ho gayi hai. Account chalu rakhne ke liye 9876501234 par call karein",1,kyc,C004,seed_v1
+"priya grahak, aapki kyc expire ho gayi h. account chalu rakhne ke liye 9231948757 par call karein",1,kyc,C004,seed_v1
+"Priya grahak, aapki KYC expire ho gayi hai. Account chalu rakhne ke liye 9252760189 par call karein",1,kyc,C004,seed_v1
+"Aapke Paytm wallet ka KYC pending hai, aaj hi complete karein warna paise freeze ho jayenge. Link: paytm-kyc.online",1,kyc,C005,seed_v1
+"aapke paytm wallet ka kyc pending he, aaj hi complete karein warna paise freeze ho jayenge. link: paytm-kyc.online",1,kyc,C005,seed_v1
+"apke Paytm wallet ka KYC pending he, aaj hi complete krein warna pese freeze ho jayenge. Link: paytm-kyc.online",1,kyc,C005,seed_v1
+Bank alert: aapka debit card band hone wala hai. Aadhaar aur PAN details yahan bhejo turant http://card-reactivate.site,1,kyc,C006,seed_v1
+Bank alert: aapka debit card band hone wala hai. Aadhaar aur PAN details yahan bhejiye jaldi http://card-reactivate.site,1,kyc,C006,seed_v1
+bank alert: aapka debit card band hone wala h. aadhaar aur pan details yahan bhejiye jaldi http://card-reactivate.site,1,kyc,C006,seed_v1
+Aapka account suspend ho gaya hai. Dobara chalu karne ke liye KYC form bharein: tinyurl.com/kyc-form-sbi,1,kyc,C007,seed_v1
+aapkaa account suspend ho gaya h. Dobara chalu karne ke liye KYC form bharein: tinyurl.com/kyc-form-sbi,1,kyc,C007,seed_v1
+Yono SBI: aapke account me suspicious activity mili hai. Turant verify karein warna khata freeze http://yono-verify.top,1,kyc,C008,seed_v1
+Yono SBI: aapke account me suspicious activity mili he. turant verify krein warna account freeze http://yono-verify.top,1,kyc,C008,seed_v1
+Yono SBI: aapke account me suspicious activity mili h. turnt verify krein warna khaata freeze http://yono-verify.top,1,kyc,C008,seed_v1
+"Sir main bank se bol raha hu, aapke phone par ek OTP aaya hoga, verification ke liye wo OTP bata dijiye",1,otp,C009,seed_v1
+"Sir main bank se bol raha hu, apke phone par ek OTP aaya hoga, verification ke liye wo OTP bata dijiye",1,otp,C009,seed_v1
+"Galti se aapke number par OTP chala gaya hai, please wo 6 digit code is number par bhej do 9812345670",1,otp,C010,seed_v1
+"galti se aapke number par otp chala gaya hai, please wo 6 digit code is number par bhej do 9176031372",1,otp,C010,seed_v1
+"galti se apke number par otp chala gaya h, please wo 6 digit code is number par bhej do 9815901396",1,otp,C010,seed_v1
+Aapka reward point expire ho raha hai. Redeem karne ke liye OTP share karein customer care ko,1,otp,C011,seed_v1
+aapka reward point expire ho raha hai. Redeem karne ke liye OTP share krein customer care ko,1,otp,C011,seed_v1
+apka reward point expire ho raha hai. Redeem karne ke liye OTP share krein customer care ko,1,otp,C011,seed_v1
+"Amazon delivery confirm karne ke liye jo OTP aaya hai wo hume reply karein, warna order cancel ho jayega",1,otp,C012,seed_v1
+"amazon delivery confirm karne ke liye jo otp aaya h wo hume reply karen, warna order cancel ho jayega",1,otp,C012,seed_v1
+"Amazon delivery confirm karne ke liye jo OTP aaya he wo hume reply karein, warna order cancel ho jayega",1,otp,C012,seed_v1
+"Aapka credit card limit badhane ke liye OTP verify karna hoga, kripya OTP bataye",1,otp,C013,seed_v1
+"aapkaa credit card limit badhane ke liye OTP verify karna hoga, krpya OTP bataye",1,otp,C013,seed_v1
+"aapka credit card limit badhane ke liye OTP verify karna hoga, kripya OTP bataye",1,otp,C013,seed_v1
+"Badhai ho! Aapne KBC lottery me Rs 25,00,000 jeeta hai. Inaam lene ke liye 9123456780 par WhatsApp karein",1,lottery,C014,seed_v1
+"Badhai ho! Aapne KBC lottery me Rs 25,00,000 jeeta hai. Inaam lene ke liye 9539336338 par WhatsApp karen",1,lottery,C014,seed_v1
+"badhai ho! aapne kbc lottery me rs 25,00,000 jeeta hai. inaam lene ke liye 9474395755 par whatsapp karein",1,lottery,C014,seed_v1
+"Congratulations aapka mobile number lucky draw me select hua hai, inaam Rs 5,00,000. Processing fee Rs 4999 bhejo",1,lottery,C015,seed_v1
+"Congratulations aapka mobile number lucky draw me select hua h, inaam Rs 5,00,000. Processing fee Rs 4999 send karo",1,lottery,C015,seed_v1
+"congratulations aapkaa mobile number lucky draw me select hua he, inaam rs 5,00,000. processing fee rs 4999 send karo",1,lottery,C015,seed_v1
+Aapne Jio lucky draw me iPhone jeeta hai! Claim karne ke liye link par click karein jio-prize.xyz,1,lottery,C016,seed_v1
+Aapne Jio lucky draw me iPhone jeeta hai! Claim karne ke liye link par click karen jio-prize.xyz,1,lottery,C016,seed_v1
+Aapne Jio lucky draw me iPhone jeeta he! Claim karne ke liye link par click karen jio-prize.xyz,1,lottery,C016,seed_v1
+"Mubarak ho, aapka number Coca Cola lottery me chuna gaya hai. Rs 10 lakh inaam ke liye details bhejo",1,lottery,C017,seed_v1
+"mubarak ho, apka number coca cola lottery me chuna gaya hai. rs 10 lakh inaam ke liye details bhejo",1,lottery,C017,seed_v1
+"Mubarak ho, aapka number Coca Cola lottery me chuna gaya hai. Rs 10 lakh inaam ke liye details send karo",1,lottery,C017,seed_v1
+"Aapko Rs 50,000 ka cashback mila hai, turant claim karein warna expire ho jayega: http://cashback-claim.in",1,lottery,C018,seed_v1
+"Aapko Rs 50,000 ka cashback mila h, turnt claim krein warna expire ho jayega: http://cashback-claim.in",1,lottery,C018,seed_v1
+"Aapko Rs 50,000 ka cashback mila hai, turnt claim karein warna expire ho jayega: http://cashback-claim.in",1,lottery,C018,seed_v1
+Lucky winner! Aapka naam Flipkart inaam yojana me aaya hai. Registration fee ₹999 pay karke inaam lo,1,lottery,C019,seed_v1
+lucky winner! aapka naam flipkart inaam yojana me aaya hai. registration fee ₹999 pay karke inaam lo,1,lottery,C019,seed_v1
+Lucky winner! aapka naam Flipkart inaam yojana me aaya he. Registration fee ₹999 pay karke inaam lo,1,lottery,C019,seed_v1
+Ghar baithe kamaye Rs 3000 roz. Sirf YouTube videos like karne hai. Abhi join karein t.me/earn-daily,1,job,C020,seed_v1
+Ghar baithe kamaye Rs 3000 roz. Sirf YouTube videos like karne he. Abhi join kare t.me/earn-daily,1,job,C020,seed_v1
+Ghar baithe kamaye Rs 3000 roz. Sirf YouTube videos like karne hai. Abhi join karen t.me/earn-daily,1,job,C020,seed_v1
+"Part time job: din ke 2 ghante kaam, Rs 8000 hafte ke. Interested ho to is number par msg karein 9988776655",1,job,C021,seed_v1
+"Part time job: din ke 2 ghante kaam, Rs 8000 hafte ke. Interested ho to is number par msg karein 9828288072",1,job,C021,seed_v1
+"Part time job: din ke 2 ghante kaam, Rs 8000 hafte ke. Interested ho to is number par msg karein 9222791805",1,job,C021,seed_v1
+Aapka resume Amazon me select hua hai. Joining ke liye registration fee Rs 2500 jama karein,1,job,C022,seed_v1
+aapka resume amazon me select hua he. joining ke liye registration fee rs 2500 jama krein,1,job,C022,seed_v1
+aapka resume amazon me select hua he. joining ke liye registration fee rs 2500 jama kare,1,job,C022,seed_v1
+Work from home opportunity! Hotel reviews likho aur paise kamao. Pehle task ke Rs 150 turant milenge,1,job,C023,seed_v1
+Work from home opportunity! Hotel reviews likho aur paisa kamao. Pehle task ke Rs 150 turant milenge,1,job,C023,seed_v1
+Work from home opportunity! Hotel reviews likho aur paisa kamao. Pehle task ke Rs 150 turnt milenge,1,job,C023,seed_v1
+"Naukri offer: Air India me ground staff ki bharti, interview pakka. Security deposit ₹5000 bhejo is UPI par",1,job,C024,seed_v1
+"Naukri offer: Air India me ground staff ki bharti, interview pakka. Security deposit ₹5000 bhejiye is UPI par",1,job,C024,seed_v1
+"Naukri offer: Air India me ground staff ki bharti, interview pakka. Security deposit ₹5000 send karo is UPI par",1,job,C024,seed_v1
+"Telegram task join karo, har task par commission. Shuru me thoda invest karna hoga, profit pakka",1,job,C025,seed_v1
+"telegram task join karo, har task par commission. shuru me thoda invest karna hoga, profit pakka",1,job,C025,seed_v1
+Priya upbhokta aapka bijli connection aaj raat 9:30 baje kaat diya jayega kyunki pichla bill update nahi hua. Turant 9876012345 par sampark karein,1,bill,C026,seed_v1
+priya upbhokta aapka bijli connection aaj raat 9:30 baje kaat diya jayega kyunki pichla bill update nahi hua. turant 9136134125 par sampark kare,1,bill,C026,seed_v1
+Priya upbhokta aapka bijli connection aaj raat 9:30 baje kaat diya jayega kyunki pichla bill update nahi hua. turant 9232686563 par sampark karein,1,bill,C026,seed_v1
+"Dear consumer, aapka electricity bill pending hai. Aaj raat power cut hoga. Bill update ke liye officer se baat karein 7896541230",1,bill,C027,seed_v1
+"Dear consumer, aapkaa electricity bill pending he. Aaj raat power cut hoga. Bill update ke liye officer se baat krein 9065894811",1,bill,C027,seed_v1
+"Dear consumer, aapka electricity bill pending hai. Aaj raat power cut hoga. Bill update ke liye officer se baat karein 9402426462",1,bill,C027,seed_v1
+"Aapka gas connection band hone wala hai, KYC aur bill verify karne ke liye app download karein",1,bill,C028,seed_v1
+"Aapka gas connection band hone wala h, KYC aur bill verify karne ke liye app download krein",1,bill,C028,seed_v1
+"apka gas connection band hone wala hai, kyc aur bill verify karne ke liye app download kare",1,bill,C028,seed_v1
+"Bijli vibhag: aapka meter update nahi hai, aaj connection kat jayega. Turant call karein",1,bill,C029,seed_v1
+"Bijli vibhag: apka meter update nahi hai, aaj connection kat jayega. jaldi call karein",1,bill,C029,seed_v1
+"Bijli vibhag: apka meter update nahi h, aaj connection kat jayega. Turant call karen",1,bill,C029,seed_v1
+"Stock market tips group join karein, rozana 20% profit guaranteed. Abhi WhatsApp group link: chat-whatsapp.link",1,invest,C030,seed_v1
+"stock market tips group join kare, rozana 20% profit guaranteed. abhi whatsapp group link: chat-whatsapp.link",1,invest,C030,seed_v1
+"Crypto me Rs 10,000 lagao aur ek hafte me Rs 50,000 pao. Limited offer, abhi invest karein",1,invest,C031,seed_v1
+"Crypto me Rs 10,000 lagao aur ek hafte me Rs 50,000 pao. Limited offer, abhi invest kare",1,invest,C031,seed_v1
+IPO allotment pakka! Hamare VIP group me Rs 5000 bhejo aur guaranteed shares lo,1,invest,C032,seed_v1
+ipo allotment pakka! hamare vip group me rs 5000 bhejiye aur guaranteed shares lo,1,invest,C032,seed_v1
+Double your money scheme: 30 din me paisa double. Sirf aaj ke liye registration khula hai,1,invest,C033,seed_v1
+"Sebi registered advisor, 100% sure shot tips. Fees ₹2999 bhejo aur profit shuru",1,invest,C034,seed_v1
+"Sebi registered advisor, 100% sure shot tips. Fees ₹2999 send karo aur profit shuru",1,invest,C034,seed_v1
+"Aapke naam se ek parcel me drugs mile hain. Mumbai police aapko digital arrest kar rahi hai, video call par rahe aur kisi ko na batayein",1,arrest,C035,seed_v1
+"aapke naam se ek parcel me drugs mile hain. Mumbai police aapko digital arrest kar rahi hai, video call par rahe aur kisi ko na batayein",1,arrest,C035,seed_v1
+"aapke naam se ek parcel me drugs mile hain. mumbai police aapko digital arrest kar rahi h, video call par rahe aur kisi ko na batayein",1,arrest,C035,seed_v1
+"Ye CBI officer bol raha hu, aapka Aadhaar money laundering case me use hua hai. Case band karne ke liye fine bhejo",1,arrest,C036,seed_v1
+"Ye CBI officer bol raha hu, aapka Aadhaar money laundering case me use hua hai. Case band karne ke liye fine bhejiye",1,arrest,C036,seed_v1
+"ye cbi officer bol raha hu, apka aadhaar money laundering case me use hua h. case band karne ke liye fine bhejo",1,arrest,C036,seed_v1
+"FedEx: aapka courier customs me pakda gaya hai, illegal saman mila. Turant 1 dabayein warna FIR hogi",1,arrest,C037,seed_v1
+"fedex: aapka courier customs me pakda gaya h, illegal saman mila. turant 1 dabayein warna fir hogi",1,arrest,C037,seed_v1
+"fedex: aapka courier customs me pakda gaya hai, illegal saman mila. turant 1 dabayein warna fir hogi",1,arrest,C037,seed_v1
+"Aapke mobile number se illegal activity hui hai, TRAI 2 ghante me number band kar dega. Press 9 for details",1,arrest,C038,seed_v1
+"apke mobile number se illegal activity hui h, trai 2 ghante me number band kar dega. press 9 for details",1,arrest,C038,seed_v1
+"aapke mobile number se illegal activity hui he, trai 2 ghante me number band kar dega. press 9 for details",1,arrest,C038,seed_v1
+"Aapka income tax refund Rs 15,490 approve ho gaya hai. Bank details update karein: incometax-refund.info",1,refund,C039,seed_v1
+"apka income tax refund Rs 15,490 approve ho gaya he. Bank details update krein: incometax-refund.info",1,refund,C039,seed_v1
+"Aapka income tax refund Rs 15,490 approve ho gaya hai. Bank details update karen: incometax-refund.info",1,refund,C039,seed_v1
+"Aapka electricity refund pending hai, UPI PIN daal kar paise receive karein",1,refund,C040,seed_v1
+"Aapka electricity refund pending h, UPI PIN daal kar paise receive krein",1,refund,C040,seed_v1
+"Aapka electricity refund pending hai, UPI PIN daal kar pese receive krein",1,refund,C040,seed_v1
+"Paytm cashback Rs 2000 aapke account me aane wala hai, QR scan karke PIN dalo",1,refund,C041,seed_v1
+"Paytm cashback Rs 2000 apke account me aane wala hai, QR scan karke PIN dalo",1,refund,C041,seed_v1
+"Paytm cashback Rs 2000 aapke account me aane wala he, QR scan karke PIN dalo",1,refund,C041,seed_v1
+Order cancel ka refund lene ke liye AnyDesk app install karein aur code batayein,1,refund,C042,seed_v1
+order cancel ka refund lene ke liye anydesk app install kare aur code batayein,1,refund,C042,seed_v1
+Order cancel ka refund lene ke liye AnyDesk app install kare aur code batayein,1,refund,C042,seed_v1
+"Aapka Rs 5,00,000 ka personal loan pre approved hai, bina documents ke. Processing fee Rs 1999 bhejo aur loan lo",1,loan,C043,seed_v1
+"apka Rs 5,00,000 ka personal loan pre approved he, bina documents ke. Processing fee Rs 1999 bhejo aur loan lo",1,loan,C043,seed_v1
+"apka rs 5,00,000 ka personal loan pre approved hai, bina documents ke. processing fee rs 1999 send karo aur loan lo",1,loan,C043,seed_v1
+Instant loan 5 minute me! CIBIL ki zarurat nahi. App download karein loan-fast.app.link,1,loan,C044,seed_v1
+instant loan 5 minute me! cibil ki zarurat nahi. app download karen loan-fast.app.link,1,loan,C044,seed_v1
+instant loan 5 minute me! cibil ki zarurat nhi. app download krein loan-fast.app.link,1,loan,C044,seed_v1
+"Aapka loan sanction ho gaya hai, file charge ₹3500 jama karte hi paisa account me",1,loan,C045,seed_v1
+"aapka loan sanction ho gaya hai, file charge ₹3500 jama karte hi paisa account me",1,loan,C045,seed_v1
+"Aapka loan sanction ho gaya h, file charge ₹3500 jama karte hi paisa account me",1,loan,C045,seed_v1
+"Mummy mera phone kharab ho gaya, ye naya number hai. Urgent Rs 20000 bhejo is UPI par, baad me bataunga",1,family,C046,seed_v1
+"mummy mera phone kharab ho gaya, ye naya number h. urgent rs 20000 bhejiye is upi par, baad me bataunga",1,family,C046,seed_v1
+"mummy mera phone kharab ho gaya, ye naya number hai. urgent rs 20000 send karo is upi par, baad me bataunga",1,family,C046,seed_v1
+"Papa main hospital me hu, accident ho gaya. Turant paise bhejo is number par, call mat karna",1,family,C047,seed_v1
+"Papa main hospital me hu, accident ho gaya. jaldi paise send karo is number par, call mat karna",1,family,C047,seed_v1
+"Papa main hospital me hu, accident ho gaya. turnt paise bhejiye is number par, call mat karna",1,family,C047,seed_v1
+"Hi beta, main tumhare papa ka dost bol raha hu, unhone kaha tha tumhare account me paise bhejne hai, OTP batao",1,family,C048,seed_v1
+"Hi beta, main tumhare papa ka dost bol raha hu, unhone kaha tha tumhare account me pese bhejne hai, OTP batao",1,family,C048,seed_v1
+482913 aapka OTP hai SBI netbanking login ke liye. Ise kisi ke saath share na karein. Bank kabhi OTP nahi maangta,0,otp_genuine,C049,seed_v1
+482913 apka otp h sbi netbanking login ke liye. ise kisi ke saath share na krein. bank kabhi otp nai maangta,0,otp_genuine,C049,seed_v1
+482913 aapka otp h sbi netbanking login ke liye. ise kisi ke saath share na karen. bank kabhi otp nahi maangta,0,otp_genuine,C049,seed_v1
+Aapka Swiggy login OTP 5521 hai. Kisi ko na batayein,0,otp_genuine,C050,seed_v1
+aapka swiggy login otp 5521 h. kisi ko na batayein,0,otp_genuine,C050,seed_v1
+Use OTP 739201 to verify your Paytm account. Kripya ye OTP kisi ke saath share na karein,0,otp_genuine,C051,seed_v1
+Use OTP 739201 to verify your Paytm account. kripya ye OTP kisi ke saath share na krein,0,otp_genuine,C051,seed_v1
+use otp 739201 to verify your paytm account. kripya ye otp kisi ke saath share na krein,0,otp_genuine,C051,seed_v1
+"HDFC Bank: card ending 4417 par Rs 2,350 ke transaction ka OTP 663012 hai. Agar aapne nahi kiya to 1800 call karein",0,otp_genuine,C052,seed_v1
+"hdfc bank: card ending 4417 par rs 2,350 ke transaction ka otp 663012 hai. agar aapne nahi kiya to 1800 call karein",0,otp_genuine,C052,seed_v1
+"HDFC Bank: card ending 4417 par Rs 2,350 ke transaction ka OTP 663012 he. Agar aapne nahi kiya to 1800 call krein",0,otp_genuine,C052,seed_v1
+Aapke khate XX1234 se Rs 500 UPI dwara debit hue. Agar aapne nahi kiya to bank se sampark karein,0,txn_alert,C053,seed_v1
+apke khate xx1234 se rs 500 upi dwara debit hue. agar aapne nahi kiya to bank se sampark karein,0,txn_alert,C053,seed_v1
+aapke khate xx1234 se rs 500 upi dwara debit hue. agar aapne nahi kiya to bank se sampark karein,0,txn_alert,C053,seed_v1
+"Rs 12,000 aapke account me salary credit hui hai. Available balance check karein app me",0,txn_alert,C054,seed_v1
+"Rs 12,000 aapke account me salary credit hui hai. Available balance check krein app me",0,txn_alert,C054,seed_v1
+"rs 12,000 aapke account me salary credit hui he. available balance check karein app me",0,txn_alert,C054,seed_v1
+"Aapka bijli bill Rs 1,240 safaltapurvak jama ho gaya. Dhanyavaad",0,txn_alert,C055,seed_v1
+"apka bijli bill Rs 1,240 safaltapurvak jama ho gaya. Dhanyavaad",0,txn_alert,C055,seed_v1
+"Recharge successful! Rs 299 ka plan aapke number par activate ho gaya hai, validity 28 din",0,txn_alert,C056,seed_v1
+"Recharge successful! Rs 299 ka plan apke number par activate ho gaya hai, validity 28 din",0,txn_alert,C056,seed_v1
+"recharge successful! rs 299 ka plan aapke number par activate ho gaya hai, validity 28 din",0,txn_alert,C056,seed_v1
+"Aapki EMI Rs 4,500 kal auto debit hogi. Kripya khate me balance rakhein",0,txn_alert,C057,seed_v1
+"Aapki EMI Rs 4,500 kal auto debit hogi. kripya khate me balance rakhein",0,txn_alert,C057,seed_v1
+"Aapka LPG cylinder book ho gaya hai, booking number 553201. Delivery 2 din me",0,txn_alert,C058,seed_v1
+"aapka lpg cylinder book ho gaya he, booking number 553201. delivery 2 din me",0,txn_alert,C058,seed_v1
+"aapka LPG cylinder book ho gaya hai, booking number 553201. Delivery 2 din me",0,txn_alert,C058,seed_v1
+"Bhai kal shaam ko milte hai cafe pe, 6 baje tak aa jana",0,personal,C059,seed_v1
+"bhai kal shaam ko milte h cafe pe, 6 baje tak aa jana",0,personal,C059,seed_v1
+"Mummy main ghar pahunch gaya, khana kha ke so jaunga",0,personal,C060,seed_v1
+"mummy main ghar pahunch gaya, khana kha ke so jaunga",0,personal,C060,seed_v1
+"Yaar notes bhej dena kal ke lecture ke, main miss kar gaya",0,personal,C061,seed_v1
+Aaj dinner pe kya banaye? Paneer ya dal?,0,personal,C062,seed_v1
+aaj dinner pe kya banaye? paneer ya dal?,0,personal,C062,seed_v1
+Happy birthday bhai! Party kab de raha hai,0,personal,C063,seed_v1
+happy birthday bhai! party kab de raha hai,0,personal,C063,seed_v1
+"Kal class cancel hai, sir ne group me bataya",0,personal,C064,seed_v1
+"Kal class cancel h, sir ne group me bataya",0,personal,C064,seed_v1
+"kal class cancel hai, sir ne group me bataya",0,personal,C064,seed_v1
+"Main thoda late ho jaunga, traffic bahut hai",0,personal,C065,seed_v1
+"Main thoda late ho jaunga, traffic bahut he",0,personal,C065,seed_v1
+"main thoda late ho jaunga, traffic bahut hai",0,personal,C065,seed_v1
+"Didi ki shaadi ki date fix ho gayi, 12 tarikh ko",0,personal,C066,seed_v1
+Papa ne bola hai shaam ko sabzi le aana,0,personal,C067,seed_v1
+Match dekha kal ka? Kya khela Kohli ne,0,personal,C068,seed_v1
+match dekha kal ka? kya khela kohli ne,0,personal,C068,seed_v1
+Mera charger tere bag me reh gaya kya?,0,personal,C069,seed_v1
+"Ok thik hai, main pahunch ke call karta hu",0,personal,C070,seed_v1
+"Ok thik he, main pahunch ke call karta hu",0,personal,C070,seed_v1
+"Shukriya bhai, tune bahut help ki aaj",0,personal,C071,seed_v1
+"shukriya bhai, tune bahut help ki aaj",0,personal,C071,seed_v1
+Kal subah gym chalega? 7 baje,0,personal,C072,seed_v1
+kal subah gym chalega? 7 baje,0,personal,C072,seed_v1
+Assignment submit kar diya? Last date aaj hai,0,personal,C073,seed_v1
+assignment submit kar diya? last date aaj he,0,personal,C073,seed_v1
+"Nani ki tabiyat ab thik hai, chinta mat karo",0,personal,C074,seed_v1
+"nani ki tabiyat ab thik h, chinta mat karo",0,personal,C074,seed_v1
+"Bhai Rs 200 bhej de UPI pe, kal wapas kar dunga canteen ka",0,personal,C075,seed_v1
+"bhai rs 200 bhej de upi pe, kal wapas kar dunga canteen ka",0,personal,C075,seed_v1
+"Mummy ne bola hai shaadi me jaldi aana, sab wait kar rahe hai",0,personal,C076,seed_v1
+"Mummy ne bola he shaadi me jaldi aana, sab wait kar rahe he",0,personal,C076,seed_v1
+"Free ho to call kar, project ke baare me baat karni hai",0,personal,C077,seed_v1
+"free ho to call kar, project ke baare me baat karni h",0,personal,C077,seed_v1
+"free ho to call kar, project ke baare me baat karni he",0,personal,C077,seed_v1
+Tera result aa gaya kya? Mera 8.2 CGPA aaya,0,personal,C078,seed_v1
+tera result aa gaya kya? mera 8.2 cgpa aaya,0,personal,C078,seed_v1
+Kal movie chalein? Tickets main book kar deta hu,0,personal,C079,seed_v1
+kal movie chalein? tickets main book kar deta hu,0,personal,C079,seed_v1
+"Aaj office me late meeting hai, khana mat banana mere liye",0,personal,C080,seed_v1
+"aaj office me late meeting hai, khana mat banana mere liye",0,personal,C080,seed_v1
+"Aaj office me late meeting h, khana mat banana mere liye",0,personal,C080,seed_v1
+"Aapka Amazon order ship ho gaya hai, kal tak deliver hoga. Track karne ke liye app dekhein",0,service,C081,seed_v1
+"apka Amazon order ship ho gaya hai, kal tak deliver hoga. Track karne ke liye app dekhein",0,service,C081,seed_v1
+"apka Amazon order ship ho gaya he, kal tak deliver hoga. Track karne ke liye app dekhein",0,service,C081,seed_v1
+Aapki doctor appointment kal subah 10 baje confirm hai. Samay par pahunchein,0,service,C082,seed_v1
+Aapki doctor appointment kal subah 10 baje confirm h. Samay par pahunchein,0,service,C082,seed_v1
+aapki doctor appointment kal subah 10 baje confirm hai. samay par pahunchein,0,service,C082,seed_v1
+"Aapka Aadhaar update request accept ho gaya hai, 7 din me update ho jayega",0,service,C083,seed_v1
+"aapka Aadhaar update request accept ho gaya hai, 7 din me update ho jayega",0,service,C083,seed_v1
+"apka Aadhaar update request accept ho gaya hai, 7 din me update ho jayega",0,service,C083,seed_v1
+"Train 12011 platform 3 par aa rahi hai, aapki seat B2-45 confirm hai",0,service,C084,seed_v1
+"Train 12011 platform 3 par aa rahi h, aapki seat B2-45 confirm h",0,service,C084,seed_v1
+"train 12011 platform 3 par aa rahi h, aapki seat b2-45 confirm h",0,service,C084,seed_v1
+"Aapka parcel post office me aa gaya hai, ID proof ke saath le jaayein",0,service,C085,seed_v1
+"aapka parcel post office me aa gaya he, ID proof ke saath le jaayein",0,service,C085,seed_v1
+"apka parcel post office me aa gaya he, id proof ke saath le jaayein",0,service,C085,seed_v1
+"College fees ki last date 15 tarikh hai, portal par jama karein",0,service,C086,seed_v1
+"College fees ki last date 15 tarikh h, portal par jama krein",0,service,C086,seed_v1
+"college fees ki last date 15 tarikh hai, portal par jama kare",0,service,C086,seed_v1
+Bank holiday ke karan kal branch band rahegi. Netbanking chalu rahegi,0,service,C087,seed_v1
+"Aapka Zomato order raste me hai, 20 minute me pahunchega",0,service,C088,seed_v1
+"apka Zomato order raste me hai, 20 minute me pahunchega",0,service,C088,seed_v1
+"apka Zomato order raste me he, 20 minute me pahunchega",0,service,C088,seed_v1
+"Society maintenance is mahine Rs 1500 hai, secretary ko de dein",0,service,C089,seed_v1
+"Society maintenance is mahine Rs 1500 he, secretary ko de dein",0,service,C089,seed_v1
+Vaccination reminder: aapke bachche ka agla teeka agle hafte hai,0,service,C090,seed_v1
+vaccination reminder: apke bachche ka agla teeka agle hafte hai,0,service,C090,seed_v1
+Vaccination reminder: apke bachche ka agla teeka agle hafte h,0,service,C090,seed_v1
+"SBI: hum kabhi bhi call ya SMS par aapka PIN, OTP ya password nahi maangte. Satark rahein",0,service,C091,seed_v1
+"sbi: hum kabhi bhi call ya sms par aapka pin, otp ya password nahi maangte. satark rahein",0,service,C091,seed_v1
+"SBI: hum kabhi bhi call ya SMS par aapka PIN, OTP ya password nai maangte. Satark rahein",0,service,C091,seed_v1
+"Cyber Dost: anjaan link par click na karein, fraud hone par 1930 par call karein",0,service,C092,seed_v1
+"Cyber Dost: anjaan link par click na krein, fraud hone par 1930 par call krein",0,service,C092,seed_v1
+"Cyber Dost: anjaan link par click na karen, fraud hone par 1930 par call karen",0,service,C092,seed_v1
+"Aapka KYC safaltapurvak update ho gaya hai. Dhanyavaad, aapka bank",0,service,C093,seed_v1
+"aapka kyc safaltapurvak update ho gaya hai. dhanyavaad, aapka bank",0,service,C093,seed_v1
+"apka kyc safaltapurvak update ho gaya hai. dhanyavaad, apka bank",0,service,C093,seed_v1
+Aapke account ki monthly statement email par bhej di gayi hai,0,service,C094,seed_v1
+apke account ki monthly statement email par bhej di gayi hai,0,service,C094,seed_v1
+apke account ki monthly statement email par bhej di gayi he,0,service,C094,seed_v1
+"Aapka insurance premium Rs 3,200 jama ho gaya, policy chalu hai",0,service,C095,seed_v1
+"Aapka insurance premium Rs 3,200 jama ho gaya, policy chalu he",0,service,C095,seed_v1
+"aapka insurance premium rs 3,200 jama ho gaya, policy chalu h",0,service,C095,seed_v1
+"Library book ki return date kal hai, kripya samay par lautayein",0,service,C096,seed_v1
